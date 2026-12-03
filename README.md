@@ -86,7 +86,7 @@ Students should benchmark on input sizes such as:
 - 1,000
 - 10,000
 - 100,000
-- 1,000,000
+- 1,000,000 // Did not include this because it will take too long to complete the test
 
 If the naive algorithm becomes too slow, a smaller maximum test size may be used for that specific experiment. The README should explain why the maximum size was reduced.
 
